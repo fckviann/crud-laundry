@@ -1,0 +1,51 @@
+@media print {
+    @page {
+        margin: 12mm;
+    }
+
+    body,
+    .lc-body,
+    .lc-nota-body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .no-print,
+    .lc-sidebar,
+    .lc-topbar,
+    .lc-backdrop,
+    .lc-alert,
+    .lc-nota-actions {
+        display: none !important;
+    }
+
+    .lc-main {
+        margin-left: 0 !important;
+    }
+
+    .lc-content {
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .lc-nota-sheet {
+        max-width: 100% !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .lc-panel,
+    .lc-kpi {
+        border-color: #CBD5E1 !important;
+        break-inside: avoid;
+    }
+
+    a {
+        color: #000000 !important;
+        text-decoration: none !important;
+    }
+}
